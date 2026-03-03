@@ -15,4 +15,4 @@
 Decisiones arquitectónicas sobre la Gateway.
 
 ## Decisiones tomadas
-- La implementación de la API Gateway para regular nuestro proyecto ha sido decidida de realizarse con el framework de desarrollo Spring en Java. [Más detalles](https://github.com/Arquisoft/yovi_es4c/wiki/Decisiones-Arquitect%C3%B3nicas:-Gateway)
+- Se ha decidido que la implementación de la API Gateway para regular nuestro proyecto se realice con el framework de desarrollo Spring en Java. [Más detalles](https://github.com/Arquisoft/yovi_es4c/wiki/Decisiones-Arquitect%C3%B3nicas:-Gateway)
