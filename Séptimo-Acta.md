@@ -22,3 +22,4 @@ Revisión del segundo entregable.
 - [[#51](https://github.com/Arquisoft/yovi_es4c/issues/51)] Añadir feedback visual para saber cuando empieza o acaba una partida.
 - [[#52](https://github.com/Arquisoft/yovi_es4c/issues/52)] Tamaño de tablero variable para permitir cualquier tamaño. 
 - [[#53](https://github.com/Arquisoft/yovi_es4c/issues/53)] Mejorar la inteligencia de los bots modificando los algoritmos.
+- [[#54](https://github.com/Arquisoft/yovi_es4c/issues/54?reload=1) Creación de la API de juego entre bots
