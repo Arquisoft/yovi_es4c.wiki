@@ -15,10 +15,10 @@
 Revisión del segundo entregable.
 
 ## Decisiones tomadas y recomendaciones
-- Distribuir mejor las responsabilidades de implementación. [#48](https://github.com/Arquisoft/yovi_es4c/issues/48)
+- [[#48](https://github.com/Arquisoft/yovi_es4c/issues/48)] Distribuir mejor las responsabilidades de implementación. 
 - Para el próximo entregable, tratar de trabajar cada uno en partes de la aplicación en las que no haya tenido mucha responsabilidad.
-- Mejorar la estética, eliminando elementos innecesarios. [#49](https://github.com/Arquisoft/yovi_es4c/issues/49)
-- Añadir paginación para evitar el scroll. [#50](https://github.com/Arquisoft/yovi_es4c/issues/50)
-- Añadir feedback visual para saber cuando empieza o acaba una partida.[#51](https://github.com/Arquisoft/yovi_es4c/issues/51)
-- Tamaño de tablero variable para permitir cualquier tamaño. [#52](https://github.com/Arquisoft/yovi_es4c/issues/52)
-- Mejorar la inteligencia de los bots modificando los algoritmos.[#53](https://github.com/Arquisoft/yovi_es4c/issues/48)
+- [[#49](https://github.com/Arquisoft/yovi_es4c/issues/49)] Mejorar la estética, eliminando elementos innecesarios. [#49](https://github.com/Arquisoft/yovi_es4c/issues/49)
+- [[#50](https://github.com/Arquisoft/yovi_es4c/issues/50)] Añadir paginación para evitar el scroll. 
+- [[#51](https://github.com/Arquisoft/yovi_es4c/issues/51)] Añadir feedback visual para saber cuando empieza o acaba una partida.
+- [[#52](https://github.com/Arquisoft/yovi_es4c/issues/52)] Tamaño de tablero variable para permitir cualquier tamaño. 
+- [[#53](https://github.com/Arquisoft/yovi_es4c/issues/53)] Mejorar la inteligencia de los bots modificando los algoritmos.
