@@ -12,7 +12,16 @@
 17/03/2026
 
 ## Acciones realizadas
-- En esta clase nosotros tratamos de trabajar cada uno en partes de la aplicación en las que no haya tenido mucha responsabilidad, pero no obstante hemos participado "un poco todos en todo". Nuestras mejoras se ven reflejadas en la rama de prueba y serán progresivamente pusheadas/mergeadas a la rama main. 
+- En esta clase nosotros tratamos de trabajar cada uno en partes de la aplicación en las que no haya tenido mucha responsabilidad, pero no obstante hemos participado "un poco todos en todo". Nuestras mejoras se ven reflejadas en la rama de prueba y serán progresivamente pusheadas/mergeadas a la rama main.
+## Cambios hechos / campos tocados
+* Algoritmos de juego --> Elías
+* Theme --> Elías
+* Login --> Sergio
+* Perfil --> Sergio
+* Historial -> Adrián
+* Home --> Adrián
+* Nav --> Pablo
+* Game --> Pablo
 ## Hemos conseguido las siguientes mejoras propuestas en el anterior Séptimo Acta
 - [[#48](https://github.com/Arquisoft/yovi_es4c/issues/48)] Distribuir mejor las responsabilidades de implementación. 
 - [[#49](https://github.com/Arquisoft/yovi_es4c/issues/49)] Mejorar la estética, eliminando elementos innecesarios.
