@@ -16,7 +16,7 @@
 ## Cambios hechos / campos tocados
 * Algoritmos de juego --> Elías
 * Theme --> Elías
-* Login --> Sergio
+* Login/Register --> Sergio
 * Perfil --> Sergio
 * Historial -> Adrián
 * Home --> Adrián
