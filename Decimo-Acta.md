@@ -1,4 +1,4 @@
-# Noveno acta del grupo C del PL4 2025-2026. 
+# Décimo acta del grupo C del PL4 2025-2026. 
 
 ## Participantes
 * Elías
