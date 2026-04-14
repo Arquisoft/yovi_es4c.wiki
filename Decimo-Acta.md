@@ -16,3 +16,4 @@ Comprobación del correcto funcionamiento de la API del bot /play y aclaración 
 ## Decisiones tomadas y recomendaciones
 - Completar el bot para poder participar en la competición de bots del game Y.
 - Optimizar JWT y asegurarse de su caducidad.
+- Adaptabilidad en LeaderBoard arreglada
