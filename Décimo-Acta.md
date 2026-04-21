@@ -12,4 +12,5 @@
 ## Decisiones tomadas y recomendaciones
 - Preparar la presentación final del proyecto.
 - Revisar y pulir la documentación existente.
-- Monitoreo y meter las pruebas en la documentación
+- Monitoreo y meter las pruebas en la documentación.
+- Actualizar OpenAPI.
